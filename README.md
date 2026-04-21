@@ -6,13 +6,6 @@ Um jogo 2D de arcade feito em Python com Pygame, onde você pilota a USS Enterpr
 
 ---
 
-## Screenshots
-
-<!-- Substitua pelos seus prints se quiser -->
-![Gameplay](https://i.imgur.com/placeholder.png)
-
----
-
 ## Gameplay
 
 - **5 fases** progressivas de asteroides
